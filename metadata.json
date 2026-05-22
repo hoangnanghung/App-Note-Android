@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Tay Ghi Chú",
+  "description": "Ứng dụng ghi chú cá nhân hoạt động offline đầy đủ tính năng, giao diện Material 3 đẹp mắt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
